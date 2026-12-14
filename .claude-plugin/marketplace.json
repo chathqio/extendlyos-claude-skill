@@ -1,0 +1,12 @@
+{
+  "name": "extendlyos",
+  "description": "ExtendlyOS skill for Claude.",
+  "owner": { "name": "Extendly" },
+  "plugins": [
+    {
+      "name": "extendlyos",
+      "source": "./",
+      "description": "Read and manage ExtendlyOS through Claude in Chrome, read-only by default, confirm before every change."
+    }
+  ]
+}

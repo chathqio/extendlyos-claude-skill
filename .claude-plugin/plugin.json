@@ -1,0 +1,8 @@
+{
+  "name": "extendlyos",
+  "version": "1.0.0",
+  "description": "Use ExtendlyOS (os.extendly.com) through Claude in Chrome: read tickets, inbox, help center, reports and location settings. Changes only after you confirm each one.",
+  "author": { "name": "Extendly" },
+  "license": "MIT",
+  "keywords": ["extendlyos", "highlevel", "support", "chrome", "claude-in-chrome"]
+}
