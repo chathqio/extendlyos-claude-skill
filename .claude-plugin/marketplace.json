@@ -6,7 +6,7 @@
     {
       "name": "extendlyos",
       "source": "./",
-      "description": "Read and manage ExtendlyOS through Claude in Chrome, read-only by default, confirm before every change."
+      "description": "Set up and manage ExtendlyOS through Claude in Chrome: new accounts, widget, help articles, announcements, tickets. Confirms before every change."
     }
   ]
 }
