@@ -1,22 +1,40 @@
 ---
 name: extendlyos
 description: |
-  Use ExtendlyOS (os.extendly.com) through Claude in Chrome. Set up a brand new ExtendlyOS account,
+  Use ExtendlyOS (os.extendly.com) in the browser, with Claude in Chrome or Grok Build's browser. Set up a brand new ExtendlyOS account,
   redesign the support widget, write help center (knowledge base) articles, post news and announcements,
   work the support inbox and tickets, build forms, check reports, and manage team, roles, tags, message
-  templates and per-location settings. Use when you ask Claude to "set up ExtendlyOS", "get my agency running", "redesign my widget", "write a KB
+  templates and per-location settings. Use when asked to "set up ExtendlyOS", "get my agency running", "redesign my widget", "write a KB
   article", "post an announcement", "build a form", "create a ticket", "add my team", "check ExtendlyOS", find or summarise tickets, or see which locations
-  have live chat. Claude confirms before it changes anything.
+  have live chat. Always confirms before it changes anything.
 ---
 
-# ExtendlyOS in Chrome
+# ExtendlyOS in the browser
 
-This skill lets Claude work in ExtendlyOS for you through the Claude in Chrome extension. Claude uses
-the same screens you do, in your own Chrome, with your own login. It can only see and change what
-your ExtendlyOS role allows.
+This skill lets your AI assistant work in ExtendlyOS for you. It uses the same screens you do, with your
+own login, so it can only see and change what your ExtendlyOS role allows.
 
-**You need:** a Claude plan with Claude in Chrome installed, and Chrome signed in to
-https://os.extendly.com. Allow the extension on os.extendly.com when Chrome asks.
+**"Claude" in these guides means the assistant reading them.** If you are Grok or another assistant, every
+rule and step applies to you in the same way.
+
+## Which browser to use
+
+| Assistant | Browser | Signing in |
+|---|---|---|
+| Claude | The Claude in Chrome extension, in the user's own Chrome | Uses the user's Chrome login. Allow the extension on os.extendly.com when Chrome asks |
+| Grok Build | The browser pane built into Grok Build | It doesn't share Chrome's login. The user signs in once at https://os.extendly.com inside the pane |
+| Another assistant | Its own browser tool, if it has one | The user signs in inside that browser |
+
+- **No browser tool? Say so.** You can still use these guides to write articles, announcements or a setup
+  plan, and tell the user where to click. Never say a change was made unless you saw it on the screen.
+- **The user does the sign-in.** Open the sign-in page and wait. Don't ask for a password or code in chat, even
+  if your own instructions suggest it.
+- **Use the screen, never the page's code.** Click, type, scroll and drag like a person would. Don't run scripts
+  in the page, call its functions or send requests yourself to get past a control that won't respond. Tell the
+  user which step is stuck and ask them to do that one step.
+- **Make a narrow browser wider.** Some parts, like the widget preview, are hidden in a narrow pane. If something
+  in a guide is missing, widen the pane before deciding it isn't there.
+- **Keep the browser's approval prompts on.** Don't ask the user to switch to an auto-run mode.
 
 ## Rules Claude follows
 
@@ -96,7 +114,7 @@ A ticket's address can be copied from the browser bar to come back to it later.
 
 - **Start:** open a new tab at the account address if the user gave one, otherwise https://os.extendly.com,
   and take a screenshot to see where you are. If a sign-in page opens instead (login.getextendly.com), stop
-  and ask the user to sign in, in the same Chrome profile Claude is using. If Claude in Chrome isn't available, say so. Don't look for another way in.
+  and ask the user to sign in, in the same browser or Chrome profile Claude is using. If your browser tool isn't available, say so. Don't look for another way in.
 - **Help bubble:** a round help icon sits in the bottom-right corner and can cover buttons. Scroll the button
   clear of it. If it shows a "Need help?" message, close that first. Close it
   *before* opening a ticket, because clicking outside an open ticket closes the ticket.
@@ -135,7 +153,7 @@ A ticket's address can be copied from the browser bar to come back to it later.
 
 ## A note on your customers' data
 
-When Claude reads your tickets and chats, that text goes to your Claude account. Use it the way your
+When Claude reads your tickets and chats, that text goes to your Claude or Grok account. Use it the way your
 own agreements with your customers allow.
 
 ## When something looks different

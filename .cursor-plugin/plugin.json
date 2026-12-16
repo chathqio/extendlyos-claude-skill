@@ -1,0 +1,16 @@
+{
+  "name": "extendlyos",
+  "version": "1.2.0",
+  "description": "Use ExtendlyOS (os.extendly.com) in the browser: set up a new account, redesign the widget, write help articles and announcements, and read tickets, inbox and reports. Changes only after you confirm.",
+  "author": {
+    "name": "Extendly"
+  },
+  "license": "MIT",
+  "keywords": [
+    "extendlyos",
+    "highlevel",
+    "support",
+    "grok-build"
+  ],
+  "skills": "./skills/"
+}

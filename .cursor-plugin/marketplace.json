@@ -1,0 +1,16 @@
+{
+  "name": "extendlyos",
+  "owner": {
+    "name": "Extendly"
+  },
+  "metadata": {
+    "description": "ExtendlyOS skill for Grok Build."
+  },
+  "plugins": [
+    {
+      "name": "extendlyos",
+      "source": "./",
+      "description": "Use ExtendlyOS (os.extendly.com) in the browser: set up a new account, redesign the widget, write help articles and announcements, and read tickets, inbox and reports. Changes only after you confirm."
+    }
+  ]
+}

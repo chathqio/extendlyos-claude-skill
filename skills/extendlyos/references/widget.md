@@ -1,6 +1,7 @@
 # Redesign or edit the support widget
 
-Settings > Widget has five tabs and a live preview on the right. The preview updates as you edit,
+Settings > Widget has five tabs and a live preview on the right. In a narrow window the preview is hidden, so
+widen it first. The preview updates as you edit,
 **before** anything is saved, so you can show a design and change nothing.
 
 | Tab | Address ends in | What's there |

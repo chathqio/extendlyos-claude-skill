@@ -24,6 +24,8 @@ emails or messages a real person**, so show the exact text and who gets it befor
 - **Filter** (top right): priority (Low, Medium, High, Critical), assigned to, read status, title contains. A number on the Filter
   button means a filter is on. Click **Clear all** when finished, or the board looks empty.
 - **Sort**: manually, by date, due date, read status or priority.
+- **The date on a card is when the ticket was created, not when it's due.** For "what's overdue?", sort by due date.
+  If the cards don't show due dates, say so, and ask before opening tickets to read them.
 - The magnifying glass searches tickets. Broad finds similar words, Strict finds exact ones.
 - **Archive & spam** holds archived tickets. They're deleted automatically after 365 days.
 

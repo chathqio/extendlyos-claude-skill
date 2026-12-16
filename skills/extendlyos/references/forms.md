@@ -15,6 +15,9 @@ and Delete are next to each other, so take a screenshot before clicking.
    empty space below the last item, inside the dashed box, and take a screenshot after each one.
    A drag can miss without any message. Start in the middle of the item's name, and repeat a little higher if it isn't there. New items arrive
    with plain labels: a Text Input says "Text" and a Dropdown says "Select".
+   **If your browser can't drag here** (Grok Build's says "Drag start was prevented by the page"), ask the user to
+   drag the items on, and tell them which ones in which order. The keyboard doesn't work for this. Then carry on
+   from step 4 yourself. GHL Mapping below also needs dragging.
    - Layout: Title, Subtitle, Paragraph, Rich Text, Separator, Spacer, Image / Media, Page Break, Page Name
    - Fields: Text Input, Textarea, Email, Number, Date, Dropdown, Checkbox, Radio Group, Color Picker,
      Monetary, URL, Hidden Field, File Upload
